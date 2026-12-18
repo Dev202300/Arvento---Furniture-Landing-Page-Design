@@ -3,5 +3,6 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: process.env.VITE_BASE_URL || 'Arvento---Furniture-Landing-Page-Design',
+  base: process.env.VITE_BASE_URL ||
+    (process.env.VERCEL ? '/' : 'Arvento---Furniture-Landing-Page-Design'),
 })
